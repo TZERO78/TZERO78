@@ -53,9 +53,5 @@ Ein Backup-Tool, das so zuverlässig arbeitet wie eine Maschine.
 * **Infrastructure:** Docker, Linux (Selfhosted), Tailscale
 * **Methodology:** "Think Simple", Cold Backups, AI-Driven Development
 
-<br>
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TZERO78&layout=compact&theme=dark&hide_border=true)
-
 ---
 Credits: *Built with a technician's mindset and AI assistance.*
